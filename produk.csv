@@ -1,0 +1,11 @@
+kode,nama,kategori,harga_jual,harga_modal,lama_datang,stok_cadangan
+B001,Beras 5kg,Sembako,75000,68000,3,8
+B002,Minyak Goreng 1L,Sembako,20000,17500,3,12
+B003,Gula Pasir 1kg,Sembako,18000,16000,3,10
+B004,Telur Ayam 1kg,Sembako,30000,27000,1,8
+B005,Tepung Terigu 1kg,Sembako,13000,11000,3,6
+B006,Kopi Sachet (renceng),Minuman,15000,12500,5,10
+B007,Sirup 600ml,Minuman,24000,19000,7,5
+B008,Air Mineral (dus),Minuman,48000,40000,2,5
+B009,Mie Instan (dus),Makanan Instan,118000,106000,4,4
+B010,Biskuit Kaleng,Makanan,55000,44000,7,4
